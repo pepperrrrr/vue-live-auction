@@ -9,6 +9,8 @@ I built this because real-time bidding is the kind of feature where the details
 matter. When people are spending real money, you can't silently lose a connection
 or drop a bid.
 
+![Live auction demo](screenshot.png)
+
 ## What it shows
 
 - **Real-time bidding** over WebSocket — bids broadcast to every connected client
