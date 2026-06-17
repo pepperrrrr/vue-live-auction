@@ -1,0 +1,23 @@
+{
+  "name": "vue-live-auction",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A real-time auction demo built with Vue 3 + WebSocket, featuring heartbeat detection and auto-reconnect.",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "start": "concurrently -n server,web -c blue,green \"npm:server\" \"npm:dev\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "concurrently": "^8.2.2",
+    "vite": "^5.2.0"
+  }
+}
