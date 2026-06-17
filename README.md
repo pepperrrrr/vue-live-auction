@@ -49,6 +49,6 @@ Vue 3 · Vite · native WebSocket · `ws` (Node) for the demo server.
 ## Why I built it
 
 I spent a couple of years as the frontend owner of cross-border e-commerce
-platforms, including a sports-cards marketplace with a live + offline auction.
+platforms, including a luxury marketplace with a live + offline auction.
 This is a stripped-down, shareable version of the reliability patterns I used
 there (heartbeat + reconnect), without any of the proprietary code.
